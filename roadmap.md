@@ -1,0 +1,12 @@
+# Roadmap
+- [x] Saved bookings with slot locking, pay-at-turf option
+- [x] Confirmation message (example format) with a single admin WhatsApp send action
+- [x] 30% advance via QR/UPI: customer uploads payment screenshot
+- [x] Admin page (sign-in): set UPI ID + QR image, verify/reject screenshots, see bookings
+- [x] UPI app-picker payment link with the exact 30% advance and screenshot upload
+- [x] Admin WhatsApp confirmation button with clear payment-verification status
+- [x] Admin Booking ID search across booking history
+- [x] Confirm 10–11 AM and 11 AM–12 PM are available booking slots
+- [x] Add 10–11 PM and 11 PM–midnight booking slots at ₹600/hr
+- [x] Set the Titan Turf logo as the browser favicon
+- [x] Let admins cancel bookings and release their reserved slots
